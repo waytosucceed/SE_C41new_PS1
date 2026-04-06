@@ -1,0 +1,130 @@
+{
+  "heading": "Speed, Distance, Time",
+  "topics": [
+    {
+      "heading": "Speed, Distance, Time",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["A plane flies 1500 km in 3 hours. What is its speed?"],
+    "options": [{"text": "105 m/s"}, {"text": "207 m/s"}, {"text": "139 m/s"}, {"text": "125 m/s"}],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["A train travels at 75 km/h. How much time will it take to travel 225 km?"],
+    "options": [{"text": "3 hours"}, {"text": "4 hours"}, {"text": "5 hours"}, {"text": "6 hours"}],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["Sarah runs 200 meters in 40 seconds. How long will it take her to run 600 meters at the same speed?"],
+    "options": [{"text": "1 minute"}, {"text": "2 minutes"}, {"text": "3 minutes"}, {"text": "4 minutes"}],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["A bus takes 6 hours to cover a distance of 360 km. If it increases its speed by 30 km/h, how long will it take to cover the same distance?"],
+    "options": [{"text": "4 hours"}, {"text": "4.5 hours"}, {"text": "5 hours"}, {"text": "6 hours"}],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["A train moving at 90 km/h takes 6 hours to reach its destination. If the train was moving at 120 km/h, how much time would it save?"],
+    "options": [{"text": "30 minutes"}, {"text": "45 minutes"}, {"text": "1 hour"}, {"text": "1 hour 30 minutes"}],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": ["Tom started his bike ride at 7:30 AM and reached his destination at 10:00 AM, covering 90 km. What was his speed?"],
+    "options": [{"text": "5 m/s"}, {"text": "4.5 m/s"}, {"text": "10 m/s"}, {"text": "2 m/s"}],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": ["A cyclist rides 24 km from home to school at 12 km/h. How much time does he take?"],
+    "options": [{"text": "1 hour"}, {"text": "2 hours"}, {"text": "3 hours"}, {"text": "4 hours"}],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["A car covers 480 km in 6 hours. If the driver increases his speed by 20 km/h, how much time will he save in traveling 480 km?"],
+    "options": [{"text": "30 minutes"}, {"text": "45 minutes"}, {"text": "1 hour"}, {"text": "1.2 hours"}],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": ["A cyclist travels a certain distance at 30 km/h and returns the same distance at 20 km/h. If the total time taken for the round trip is 5 hours, what is the distance traveled in one direction?"],
+    "options": [{"text": "40 km"}, {"text": "50 km"}, {"text": "60 km"}, {"text": "70 km"}],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["A runner completes an 800 m race in 2 minutes and 40 seconds. Will he be able to beat another runner who runs at 5.5 m/s?"],
+    "options": [{"text": "Yes"}, {"text": "No"}, {"text": "Insufficient information"}, {"text": "Cannot be determined"}],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["Daniel and Ethan take a 720 km road trip. Daniel drives at 90 km/h for the first 4 hours before handing over the wheel to Ethan. Ethan drives the remaining distance at 120 km/h. How long did the entire trip take?"],
+    "options": [{"text": "6 hours 30 min"}, {"text": "7 hours"}, {"text": "7 hours 15 min"}, {"text": "7.5 hours"}],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": ["A woman walks at a speed of 6 km/h. If she had walked 2 km/h faster, she would have taken 30 minutes less to cover a certain distance. What is the distance?"],
+    "options": [{"text": "12 km"}, {"text": "10 km"}, {"text": "9 km"}, {"text": "8 km"}],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["A train travels a certain distance at 120 km/h and returns the same distance at 60 km/h. If the total time taken for the round trip is 6 hours, what is the distance traveled in one direction?"],
+    "options": [{"text": "180 km"}, {"text": "200 km"}, {"text": "220 km"}, {"text": "240 km"}],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": ["Sophia is driving from City M to City N, which are 360 km apart. She drives at a constant speed of 90 km/h. After taking a 45-minute break midway, she resumes her journey at the same speed. What is the total time taken by Sophia to reach City N?"],
+    "options": [{"text": "4 hours"}, {"text": "4 hours 45 min"}, {"text": "5 hours"}, {"text": "5 hours 15 min"}],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": ["A runner completes a 400 m race in 80 seconds. Will he be able to beat another runner who runs at 5 m/s?"],
+    "options": [{"text": "Yes"}, {"text": "No"}, {"text": "It will be tie"}, {"text": "Cannot be determined"}],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": ["A swimmer completes a 200 m race in 4 minutes. Will he be able to beat another swimmer who swims at 1 m/s?"],
+    "options": [{"text": "Yes"}, {"text": "No"}, {"text": "Insufficient information"}, {"text": "Cannot be determined"}],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": ["Liam and Noah take a 480 km road trip. Liam drives at 120 km/h for the first 2 hours before handing over the wheel to Noah. Noah drives the remaining distance at 60 km/h. How long did the entire trip take?"],
+    "options": [{"text": "6 hours"}, {"text": "6 hours 30 min"}, {"text": "6 hours 45 min"}, {"text": "7.5 hours"}],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": ["A boy walks at a speed of 4 km/h. If he had walked 2 km/h faster, he would have taken 15 minutes less to cover a certain distance. What is the distance?"],
+    "options": [{"text": "3 km"}, {"text": "4 km"}, {"text": "6 km"}, {"text": "8 km"}],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": ["Emma is driving from Town C to Town D, which are 240 km apart. She drives at a constant speed of 80 km/h. After taking a 1 hour 15 min break midway, she resumes her journey at the same speed. What is the total time taken by Emma to reach Town D?"],
+    "options": [{"text": "3 hours 15 min"}, {"text": "4 hours"}, {"text": "4 hours 15 min"}, {"text": "4 hours 30 min"}],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": ["A cyclist covers 1000 m in 180. Can he beat another cyclist who rides at 5 m/s?"],
+    "options": [{"text": "Yes"}, {"text": "No"}, {"text": "Insufficient information"}, {"text": "Cannot be determined"}],
+    "answer": 0
+  }
+]
+    }
+  ]
+}
